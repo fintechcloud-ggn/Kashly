@@ -22,11 +22,11 @@ export default function SiteHeader() {
       <div className="mx-auto flex h-[96px] w-full max-w-[1280px] items-center justify-between gap-4 px-5 lg:px-8">
         <Link to="/" className="flex items-center gap-3">
           <div className="flex h-11 w-11 items-center justify-center rounded-full border-4 border-[#f26d21] text-xl font-bold text-[#f26d21]">
-            Q
+            K
           </div>
           <div>
-            <p className="text-3xl font-black tracking-[0.18em] text-[#4a4a4a]">QUA</p>
-            <p className="-mt-1 text-[10px] tracking-[0.2em] text-slate-500">QUICK URGENT ASSURED</p>
+            <p className="text-3xl font-black tracking-[0.12em] text-[#4a4a4a]">KASHLY</p>
+            <p className="-mt-1 text-[10px] tracking-[0.16em] text-slate-500">FAST DIGITAL LOANS</p>
           </div>
         </Link>
 

@@ -21,10 +21,10 @@ export default function AboutPage() {
     <MarketingLayout>
       <section className="mx-auto w-full max-w-[1280px] px-5 py-14 lg:px-8">
         <div className="rounded-3xl bg-white p-8 shadow-sm md:p-12">
-          <h1 className="text-4xl font-bold text-slate-900 md:text-5xl">About QUA</h1>
+          <h1 className="text-4xl font-bold text-slate-900 md:text-5xl">About Kashly</h1>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-slate-600">
-            QUA stands for Quick Urgent Assured. We help businesses access working capital through a digital-first
-            lending platform designed for speed, transparency, and trust.
+            Kashly helps businesses access working capital through a digital-first lending platform designed for speed,
+            transparency, and trust.
           </p>
           <div className="mt-8 overflow-hidden rounded-3xl bg-[#fff5ef] p-6 md:p-8">
             <img

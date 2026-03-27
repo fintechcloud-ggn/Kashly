@@ -93,7 +93,7 @@ export default function HomePage() {
       <section className="mx-auto mt-10 w-full max-w-[1280px] px-5 lg:px-8">
         <div className="grid gap-6 rounded-[28px] bg-white p-8 shadow-[0_4px_20px_rgba(0,0,0,0.08)] md:grid-cols-2 md:p-10">
           <div>
-            <h2 className="font-['Quando'] text-3xl text-[#f26a3e] md:text-4xl">Why Choose QUA?</h2>
+            <h2 className="font-['Quando'] text-3xl text-[#f26a3e] md:text-4xl">Why Choose Kashly?</h2>
             <p className="mt-4 text-slate-600">
               We combine digital verification, transparent pricing, and quick support to make borrowing simple.
             </p>

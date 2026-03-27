@@ -1,0 +1,35 @@
+<svg width="900" height="640" viewBox="0 0 900 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="10" x2="860" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F1E8"/>
+      <stop offset="1" stop-color="#D6C8B4"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5BE8A2"/>
+      <stop offset="1" stop-color="#2CB86F"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="640" fill="url(#bg)"/>
+  <circle cx="130" cy="198" r="88" fill="#FFFFFF" fill-opacity="0.34"/>
+
+  <rect x="500" y="98" width="318" height="488" rx="22" fill="#DFECF5"/>
+  <rect x="500" y="360" width="318" height="226" rx="0" fill="#D7E5EE"/>
+
+  <circle cx="700" cy="209" r="82" fill="#F2CCAD"/>
+  <rect x="634" y="283" width="170" height="236" rx="24" fill="#C0D4E4"/>
+  <rect x="580" y="306" width="236" height="244" rx="42" fill="#CFE0EC"/>
+
+  <rect x="519" y="244" width="138" height="224" rx="25" transform="rotate(-15 519 244)" fill="#2D4158"/>
+  <rect x="536" y="264" width="104" height="182" rx="16" transform="rotate(-15 536 264)" fill="url(#phone)"/>
+
+  <circle cx="574" cy="330" r="22" fill="#FFFFFF" fill-opacity="0.72"/>
+  <path d="M563 331L571 339L585 323" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="548" y="375" font-size="14" font-family="Arial" fill="white" font-weight="700">LOAN APPROVED</text>
+  <text x="548" y="395" font-size="10" font-family="Arial" fill="#E9FFF2" font-weight="700">BY QUALOANS</text>
+
+  <circle cx="618" cy="58" r="5" fill="#E8BF74"/>
+  <circle cx="658" cy="81" r="4" fill="#F3D498"/>
+  <circle cx="738" cy="64" r="4" fill="#E8BF74"/>
+  <rect x="792" y="560" width="20" height="20" transform="rotate(45 792 560)" fill="#FFFFFF" fill-opacity="0.7"/>
+</svg>
